@@ -27,6 +27,9 @@
 - [Affordable SEO Services Online for Agencies](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-t-6449ca/affordable-seo-services-online/): Affordable SEO services online for U.S. agencies, with transparent pricing and branded reports. Review your options and call to discuss a fit.
 - [Outsourced Affordable SEO Services for Agencies](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-t-6449ca/outsourced-affordable-seo-services/): Outsourced affordable SEO services for U.S. agencies, with branded reports and clear monthly pricing. Talk with White Label SEO Firm about your workload.
 
+## Newsroom
+- [New SEO Resources Help Agencies Assess Small Business Client Needs](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-t-6449ca/news/2026-12-09-new-seo-resources-help-agencies-assess-small/): White Label SEO Firm published a small business SEO guide this week, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-09)
+
 ## Pages
 - [Affordable SEO Services](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-t-6449ca/): Get dependable SEO support under your agency’s brand, with transparent pricing starting at $99 per month. Call +16237454642.
 - [About and Contact White Label SEO Firm](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-t-6449ca/about/): About White Label SEO Firm - SEO Services You Can Trust.
@@ -34,4 +37,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-t-6449ca/sitemap.xml)
-- [Main resource site](https://white-label-seo-national.localbusinesses1.chatgpt.site/news/2026-12-08-agencies-get-a-new-seo-guide-youtube-video-and-podcast/)
+- [News RSS feed](https://local-business-guides.github.io/white-label-seo-firm-seo-services-you-can-t-6449ca/news/rss.xml)
+- [Main resource site](https://white-label-seo-national.localbusinesses1.chatgpt.site/news/2026-12-08-agencies-get-a-downloadable-guide-for-small-business-seo/)
